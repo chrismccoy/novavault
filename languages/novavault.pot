@@ -1,0 +1,823 @@
+# Copyright (C) 2026 Chris McCoy
+# This file is distributed under the same license as the NovaVault theme.
+msgid ""
+msgstr ""
+"Project-Id-Version: NovaVault 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/novavault\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-09-17T13:43:49+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: novavault\n"
+
+#. Theme Name of the theme
+#: style.css
+#: inc/customizer.php:131
+msgid "NovaVault"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://github.com/chrismccoy/novavault"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "A single page theme that lists downloadable files."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Chris McCoy"
+msgstr ""
+
+#: inc/category-icons.php:37
+#: inc/category-icons.php:51
+#: inc/meta-box.php:232
+msgid "Icon"
+msgstr ""
+
+#: inc/category-icons.php:39
+#: inc/category-icons.php:55
+msgid "Font Awesome 6 classes shown before the name on the filter pill, e.g. \"fa-solid fa-palette\". Leave blank for no icon."
+msgstr ""
+
+#: inc/customizer.php:13
+msgid "Brand title"
+msgstr ""
+
+#: inc/customizer.php:18
+msgid "Brand tagline"
+msgstr ""
+
+#: inc/customizer.php:23
+msgid "Pill label"
+msgstr ""
+
+#: inc/customizer.php:25
+msgid "Leave blank to hide the pill."
+msgstr ""
+
+#: inc/customizer.php:29
+msgid "Pill link"
+msgstr ""
+
+#: inc/customizer.php:31
+msgid "Opens in a new tab. Leave blank for plain text."
+msgstr ""
+
+#: inc/customizer.php:35
+msgid "Pill icon"
+msgstr ""
+
+#: inc/customizer.php:37
+msgid "Font Awesome 6 classes, e.g. \"fa-brands fa-github\". Leave blank for no icon."
+msgstr ""
+
+#: inc/customizer.php:41
+msgid "Eyebrow badge"
+msgstr ""
+
+#: inc/customizer.php:43
+msgid "Small highlighted word before the eyebrow text. Leave blank to hide it."
+msgstr ""
+
+#: inc/customizer.php:47
+msgid "Eyebrow"
+msgstr ""
+
+#: inc/customizer.php:49
+#: inc/customizer.php:67
+msgid "Leave blank to hide it."
+msgstr ""
+
+#: inc/customizer.php:53
+msgid "Heading"
+msgstr ""
+
+#: inc/customizer.php:55
+msgid "First line of the heading."
+msgstr ""
+
+#: inc/customizer.php:59
+msgid "Heading highlight"
+msgstr ""
+
+#: inc/customizer.php:61
+msgid "Second line, in gradient text. Leave both heading fields blank to use the site title."
+msgstr ""
+
+#: inc/customizer.php:65
+msgid "Text"
+msgstr ""
+
+#: inc/customizer.php:71
+msgid "Downloads per page"
+msgstr ""
+
+#: inc/customizer.php:73
+msgid "Cards shown before the \"Load more\" button, and added by each click. 1 to 100."
+msgstr ""
+
+#: inc/customizer.php:82
+msgid "Footer note"
+msgstr ""
+
+#: inc/customizer.php:84
+msgid "Shown after the year with a shield icon. Leave blank to hide both."
+msgstr ""
+
+#. translators: %d: stat card number.
+#: inc/customizer.php:92
+#, php-format
+msgid "Card %d heading"
+msgstr ""
+
+#. translators: %d: stat card number.
+#: inc/customizer.php:98
+#, php-format
+msgid "Card %d text"
+msgstr ""
+
+#: inc/customizer.php:100
+msgid "Leave heading and text blank to hide this card."
+msgstr ""
+
+#: inc/customizer.php:137
+msgid "Top bar"
+msgstr ""
+
+#: inc/customizer.php:138
+msgid "Hero"
+msgstr ""
+
+#: inc/customizer.php:139
+msgid "Stat cards"
+msgstr ""
+
+#: inc/customizer.php:140
+msgid "Downloads grid"
+msgstr ""
+
+#: inc/customizer.php:141
+msgid "Footer"
+msgstr ""
+
+#: inc/demo-data.php:12
+msgid "Creative assets"
+msgstr ""
+
+#: inc/demo-data.php:13
+msgid "Changelog"
+msgstr ""
+
+#: inc/demo-data.php:16
+msgid "Fresh"
+msgstr ""
+
+#: inc/demo-data.php:17
+msgid "36 new drops this month"
+msgstr ""
+
+#: inc/demo-data.php:18
+msgid "Assets that"
+msgstr ""
+
+#: inc/demo-data.php:19
+msgid "ship with you."
+msgstr ""
+
+#: inc/demo-data.php:20
+msgid "Design kits, code, fonts, sound and 3D. Versioned, checksum-verified and ready for commercial work."
+msgstr ""
+
+#: inc/demo-data.php:22
+#: inc/demo-importer.php:456
+#: inc/template-functions.php:30
+#: index.php:26
+msgid "Downloads"
+msgstr ""
+
+#: inc/demo-data.php:24
+msgid "Avg. rating"
+msgstr ""
+
+#: inc/demo-data.php:26
+#: inc/demo-importer.php:458
+#: inc/post-types.php:66
+msgid "Categories"
+msgstr ""
+
+#: inc/demo-data.php:27
+msgid "Demo content: all products are fictional"
+msgstr ""
+
+#: inc/demo-data.php:36
+msgid "Design"
+msgstr ""
+
+#: inc/demo-data.php:37
+msgid "Code"
+msgstr ""
+
+#: inc/demo-data.php:38
+msgid "Docs"
+msgstr ""
+
+#: inc/demo-data.php:39
+msgid "Media"
+msgstr ""
+
+#: inc/demo-data.php:40
+msgid "Audio"
+msgstr ""
+
+#: inc/demo-data.php:41
+msgid "Fonts"
+msgstr ""
+
+#: inc/demo-data.php:42
+msgid "3D"
+msgstr ""
+
+#: inc/demo-data.php:43
+msgid "Templates"
+msgstr ""
+
+#: inc/demo-importer.php:81
+#, php-format
+msgid "NovaVault demo placeholder (.%s). This is not a real product file."
+msgstr ""
+
+#: inc/demo-importer.php:149
+#, php-format
+msgid "Could not create %1$s: %2$s"
+msgstr ""
+
+#: inc/demo-importer.php:155
+#, php-format
+msgid "Demo file (%s)"
+msgstr ""
+
+#: inc/demo-importer.php:272
+msgid "Demo content is already installed. Remove it first, or choose \"Replace\"."
+msgstr ""
+
+#: inc/demo-importer.php:419
+#: inc/demo-importer.php:440
+msgid "NovaVault Demo Content"
+msgstr ""
+
+#: inc/demo-importer.php:420
+msgid "NovaVault Demo"
+msgstr ""
+
+#: inc/demo-importer.php:443
+msgid "View site"
+msgstr ""
+
+#: inc/demo-importer.php:450
+msgid "Fill the site with a fictional asset store (\"Driftline\"): 36 downloads across 8 categories and 14 file types, with badges, versions, sizes, download counts, icons, colours and preview links, plus matching Customizer text."
+msgstr ""
+
+#: inc/demo-importer.php:451
+msgid "Everything the importer creates is tagged. Removing it deletes only that content and puts your previous Customizer values back. Downloads you created yourself are never touched."
+msgstr ""
+
+#: inc/demo-importer.php:453
+msgid "Installed demo content"
+msgstr ""
+
+#: inc/demo-importer.php:457
+msgid "Placeholder files"
+msgstr ""
+
+#: inc/demo-importer.php:459
+msgid "Customizer values"
+msgstr ""
+
+#: inc/demo-importer.php:459
+msgid "Demo values applied"
+msgstr ""
+
+#: inc/demo-importer.php:459
+msgid "Your own values"
+msgstr ""
+
+#: inc/demo-importer.php:463
+msgid "Import"
+msgstr ""
+
+#: inc/demo-importer.php:471
+msgid "Replace the demo content that is already installed"
+msgstr ""
+
+#: inc/demo-importer.php:475
+msgid "Import demo content"
+msgstr ""
+
+#: inc/demo-importer.php:478
+msgid "Remove"
+msgstr ""
+
+#: inc/demo-importer.php:482
+msgid "Remove demo content"
+msgstr ""
+
+#: inc/demo-importer.php:485
+msgid "Command line: wp novavault demo import [--replace] | wp novavault demo remove | wp novavault demo status"
+msgstr ""
+
+#: inc/demo-importer.php:495
+msgid "You are not allowed to manage demo content."
+msgstr ""
+
+#: inc/demo-importer.php:534
+#, php-format
+msgid "Imported %1$d downloads in %2$d categories with %3$d placeholder files."
+msgstr ""
+
+#: inc/demo-importer.php:553
+#, php-format
+msgid "Removed %1$d downloads, %2$d files and %3$d categories. Your Customizer values are restored."
+msgstr ""
+
+#: inc/meta-box.php:90
+msgid "Download Details"
+msgstr ""
+
+#: inc/meta-box.php:103
+msgid "Download title"
+msgstr ""
+
+#: inc/meta-box.php:133
+msgid "Size"
+msgstr ""
+
+#: inc/meta-box.php:135
+msgid "Shown as typed, e.g. \"248 MB\". Leave blank to use the attached file size."
+msgstr ""
+
+#: inc/meta-box.php:138
+msgid "Version"
+msgstr ""
+
+#: inc/meta-box.php:140
+msgid "A \"v\" is added in front when the version starts with a number."
+msgstr ""
+
+#: inc/meta-box.php:143
+msgid "Extension"
+msgstr ""
+
+#: inc/meta-box.php:145
+msgid "Letters and numbers only, e.g. \"fig\". Leave blank to use the attached file extension."
+msgstr ""
+
+#: inc/meta-box.php:148
+#: inc/meta-box.php:227
+msgid "Label"
+msgstr ""
+
+#: inc/meta-box.php:149
+msgid "Bestseller"
+msgstr ""
+
+#: inc/meta-box.php:150
+msgid "Badge next to the extension. Leave blank to hide it."
+msgstr ""
+
+#: inc/meta-box.php:153
+msgid "Download count"
+msgstr ""
+
+#: inc/meta-box.php:155
+msgid "Shown as typed. Leave blank to hide it."
+msgstr ""
+
+#: inc/meta-box.php:164
+msgid "File"
+msgstr ""
+
+#: inc/meta-box.php:167
+#: inc/meta-box.php:168
+msgid "No file selected."
+msgstr ""
+
+#: inc/meta-box.php:171
+msgid "Choose download file"
+msgstr ""
+
+#: inc/meta-box.php:171
+msgid "Use this file"
+msgstr ""
+
+#: inc/meta-box.php:172
+msgid "Select file"
+msgstr ""
+
+#: inc/meta-box.php:175
+msgid "Remove file"
+msgstr ""
+
+#: inc/meta-box.php:181
+msgid "Category"
+msgstr ""
+
+#: inc/meta-box.php:184
+msgid "— None —"
+msgstr ""
+
+#: inc/meta-box.php:192
+msgid "Manage categories"
+msgstr ""
+
+#: inc/meta-box.php:197
+msgid "Description"
+msgstr ""
+
+#: inc/meta-box.php:203
+msgid "View URL"
+msgstr ""
+
+#: inc/meta-box.php:206
+msgid "Link for the eye button. Leave blank to hide it."
+msgstr ""
+
+#: inc/meta-box.php:219
+msgid "Label colour"
+msgstr ""
+
+#: inc/meta-box.php:235
+msgid "Font Awesome 6 classes, e.g. \"fa-solid fa-cube\". Invalid values fall back to a file icon."
+msgstr ""
+
+#: inc/meta-box.php:239
+msgid "Icon colour"
+msgstr ""
+
+#: inc/post-types.php:11
+msgctxt "post type general name"
+msgid "Downloads"
+msgstr ""
+
+#: inc/post-types.php:12
+msgctxt "post type singular name"
+msgid "Download"
+msgstr ""
+
+#: inc/post-types.php:13
+msgctxt "admin menu"
+msgid "Downloads"
+msgstr ""
+
+#: inc/post-types.php:14
+msgctxt "add new on admin bar"
+msgid "Download"
+msgstr ""
+
+#: inc/post-types.php:15
+msgctxt "download"
+msgid "Add New"
+msgstr ""
+
+#: inc/post-types.php:16
+msgid "Add New Download"
+msgstr ""
+
+#: inc/post-types.php:17
+msgid "New Download"
+msgstr ""
+
+#: inc/post-types.php:18
+msgid "Edit Download"
+msgstr ""
+
+#: inc/post-types.php:19
+msgid "View Download"
+msgstr ""
+
+#: inc/post-types.php:20
+msgid "All Downloads"
+msgstr ""
+
+#: inc/post-types.php:21
+msgid "Search Downloads"
+msgstr ""
+
+#: inc/post-types.php:22
+msgid "No downloads found."
+msgstr ""
+
+#: inc/post-types.php:23
+msgid "No downloads found in Trash."
+msgstr ""
+
+#: inc/post-types.php:24
+msgid "Filter downloads list"
+msgstr ""
+
+#: inc/post-types.php:25
+msgid "Downloads list navigation"
+msgstr ""
+
+#: inc/post-types.php:26
+msgid "Downloads list"
+msgstr ""
+
+#: inc/post-types.php:27
+msgid "Download published."
+msgstr ""
+
+#: inc/post-types.php:28
+msgid "Download updated."
+msgstr ""
+
+#: inc/post-types.php:35
+msgid "Files listed on the homepage."
+msgstr ""
+
+#: inc/post-types.php:64
+msgctxt "taxonomy general name"
+msgid "Download Categories"
+msgstr ""
+
+#: inc/post-types.php:65
+msgctxt "taxonomy singular name"
+msgid "Download Category"
+msgstr ""
+
+#: inc/post-types.php:67
+msgid "All Categories"
+msgstr ""
+
+#: inc/post-types.php:68
+msgid "Edit Category"
+msgstr ""
+
+#: inc/post-types.php:69
+msgid "View Category"
+msgstr ""
+
+#: inc/post-types.php:70
+msgid "Update Category"
+msgstr ""
+
+#: inc/post-types.php:71
+msgid "Add New Category"
+msgstr ""
+
+#: inc/post-types.php:72
+msgid "New Category Name"
+msgstr ""
+
+#: inc/post-types.php:73
+msgid "Search Categories"
+msgstr ""
+
+#: inc/post-types.php:74
+msgid "Popular Categories"
+msgstr ""
+
+#: inc/post-types.php:75
+msgid "Separate categories with commas"
+msgstr ""
+
+#: inc/post-types.php:76
+msgid "Add or remove categories"
+msgstr ""
+
+#: inc/post-types.php:77
+msgid "Choose from the most used categories"
+msgstr ""
+
+#: inc/post-types.php:78
+msgid "No categories found."
+msgstr ""
+
+#: inc/post-types.php:79
+msgid "&larr; Back to Categories"
+msgstr ""
+
+#: inc/redirects.php:44
+msgid "Not found"
+msgstr ""
+
+#: inc/rest.php:54
+msgid "The download list has changed. Reload the list."
+msgstr ""
+
+#: inc/rest.php:66
+msgid "Unsupported page size."
+msgstr ""
+
+#: inc/rest.php:74
+msgid "Offset is past the end of the download list."
+msgstr ""
+
+#: inc/setup.php:62
+#, php-format
+msgid "Downloads shown: %d"
+msgstr ""
+
+#: inc/setup.php:63
+msgid "Download started"
+msgstr ""
+
+#: inc/setup.php:64
+#, php-format
+msgid "%s is on its way to your device."
+msgstr ""
+
+#: inc/setup.php:65
+msgid "Starting…"
+msgstr ""
+
+#: inc/setup.php:66
+#: template-parts/download-card.php:73
+msgid "Download"
+msgstr ""
+
+#: inc/template-functions.php:20
+msgid "Premium assets"
+msgstr ""
+
+#: inc/template-functions.php:24
+msgid "New"
+msgstr ""
+
+#: inc/template-functions.php:25
+msgid "24 files dropped this week"
+msgstr ""
+
+#: inc/template-functions.php:26
+msgid "Downloads that"
+msgstr ""
+
+#: inc/template-functions.php:27
+msgid "feel alive."
+msgstr ""
+
+#: inc/template-functions.php:28
+msgid "UI kits, 3D packs, reports & video. Blazing CDN, versioned, checksum-verified."
+msgstr ""
+
+#: inc/template-functions.php:32
+msgid "Rating"
+msgstr ""
+
+#: inc/template-functions.php:34
+msgid "Uptime"
+msgstr ""
+
+#: inc/template-functions.php:35
+msgid "All checksums verified"
+msgstr ""
+
+#: inc/template-functions.php:73
+#: inc/template-functions.php:238
+msgid "Violet"
+msgstr ""
+
+#: inc/template-functions.php:79
+#: inc/template-functions.php:223
+msgid "Sky"
+msgstr ""
+
+#: inc/template-functions.php:85
+#: inc/template-functions.php:218
+msgid "Amber"
+msgstr ""
+
+#: inc/template-functions.php:91
+msgid "Rose"
+msgstr ""
+
+#: inc/template-functions.php:97
+#: inc/template-functions.php:228
+msgid "Emerald"
+msgstr ""
+
+#: inc/template-functions.php:103
+msgid "Indigo"
+msgstr ""
+
+#: inc/template-functions.php:109
+msgid "Fuchsia"
+msgstr ""
+
+#: inc/template-functions.php:115
+msgid "Teal"
+msgstr ""
+
+#: inc/template-functions.php:121
+msgid "Orange"
+msgstr ""
+
+#: inc/template-functions.php:127
+msgid "Lime"
+msgstr ""
+
+#: inc/template-functions.php:133
+msgid "Cyan"
+msgstr ""
+
+#: inc/template-functions.php:139
+#: inc/template-functions.php:233
+msgid "Pink"
+msgstr ""
+
+#: inc/template-functions.php:213
+msgid "White"
+msgstr ""
+
+#: inc/template-tags.php:13
+msgid "Skip to content"
+msgstr ""
+
+#: inc/template-tags.php:59
+msgid "Search downloads"
+msgstr ""
+
+#: inc/template-tags.php:65
+msgid "Search files, tags..."
+msgstr ""
+
+#: inc/template-tags.php:71
+msgid "Search"
+msgstr ""
+
+#: inc/template-tags.php:103
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: inc/template-tags.php:139
+msgid "Size:"
+msgstr ""
+
+#: inc/template-tags.php:142
+msgid "Version:"
+msgstr ""
+
+#: inc/template-tags.php:145
+msgid "Downloads:"
+msgstr ""
+
+#: inc/template-tags.php:165
+#, php-format
+msgid "%1$s © %2$s"
+msgstr ""
+
+#: index.php:33
+msgid "Load more"
+msgstr ""
+
+#: template-parts/content-none.php:19
+msgid "No downloads match"
+msgstr ""
+
+#: template-parts/content-none.php:20
+msgid "Try another category or search term."
+msgstr ""
+
+#: template-parts/content-none.php:22
+msgid "No downloads yet"
+msgstr ""
+
+#: template-parts/content-none.php:23
+msgid "New files will appear here as soon as they are published."
+msgstr ""
+
+#: template-parts/content-none.php:28
+msgid "Add a download"
+msgstr ""
+
+#: template-parts/download-card.php:39
+msgid "Format:"
+msgstr ""
+
+#: template-parts/download-card.php:79
+msgid "Unavailable"
+msgstr ""
+
+#: template-parts/download-card.php:89
+msgid "Preview"
+msgstr ""
+
+#. translators: %s: download title.
+#: template-parts/download-card.php:96
+#, php-format
+msgid "Preview %s (opens in a new tab)"
+msgstr ""
+
+#: template-parts/hero.php:51
+msgid "Filter downloads by category"
+msgstr ""
+
+#: template-parts/hero.php:53
+msgid "All"
+msgstr ""

@@ -1,0 +1,172 @@
+/**
+ * Icon picker
+ */
+
+.novavault-icon-picker__row {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.novavault-icon-picker__input-wrap {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	flex: 1 1 200px;
+	min-width: 0;
+}
+
+.novavault-icon-picker__input-wrap .novavault-icon-picker__input {
+	width: 100%;
+}
+
+.novavault-icon-picker__preview {
+	position: absolute;
+	left: 10px;
+	top: 50%;
+	transform: translateY(-50%);
+	font-size: 14px;
+	color: #2c3338;
+	pointer-events: none;
+}
+
+.novavault-icon-picker__input-wrap--has-icon .novavault-icon-picker__input {
+	padding-left: 32px;
+}
+
+.novavault-icon-picker__row .button {
+	flex: 0 0 auto;
+}
+
+.novavault-icon-picker__modal {
+	position: fixed;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.6);
+	z-index: 100050;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	backdrop-filter: blur(2px);
+}
+
+.novavault-icon-picker__box {
+	background: #fff;
+	width: 90%;
+	max-width: 650px;
+	max-height: 80vh;
+	border-radius: 8px;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+}
+
+.novavault-icon-picker__header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 15px 20px;
+	background: #f8f9fa;
+	border-bottom: 1px solid #e9ecef;
+}
+
+.novavault-icon-picker__header h2 {
+	margin: 0;
+	padding: 0;
+	font-size: 16px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.novavault-icon-picker__close {
+	background: none;
+	border: none;
+	font-size: 24px;
+	color: #646970;
+	cursor: pointer;
+	line-height: 1;
+	padding: 0 5px;
+}
+
+.novavault-icon-picker__close:hover {
+	color: #d63638;
+}
+
+.novavault-icon-picker__search {
+	padding: 12px 20px;
+	border-bottom: 1px solid #eee;
+}
+
+.novavault-icon-picker__search input {
+	width: 100%;
+	padding: 8px 12px;
+	font-size: 14px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	box-sizing: border-box;
+}
+
+.novavault-icon-picker__body {
+	padding: 20px;
+	overflow-y: auto;
+	flex: 1;
+}
+
+.novavault-icon-picker__no-results {
+	text-align: center;
+	color: #888;
+	padding: 20px;
+}
+
+.novavault-icon-picker__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(85px, 1fr));
+	gap: 10px;
+}
+
+.novavault-icon-picker__icon {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding: 12px 6px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	cursor: pointer;
+	transition: all 0.15s ease-in-out;
+}
+
+.novavault-icon-picker__icon i {
+	font-size: 22px;
+	color: #2c3338;
+	margin-bottom: 6px;
+}
+
+.novavault-icon-picker__icon span {
+	font-size: 11px;
+	color: #646970;
+	text-align: center;
+	word-break: break-word;
+	line-height: 1.2;
+}
+
+.novavault-icon-picker__icon:hover,
+.novavault-icon-picker__icon:focus {
+	background: #2271b1;
+	border-color: #2271b1;
+}
+
+.novavault-icon-picker__icon:hover i,
+.novavault-icon-picker__icon:hover span,
+.novavault-icon-picker__icon:focus i,
+.novavault-icon-picker__icon:focus span {
+	color: #fff;
+}
+
+@media screen and (max-width: 782px) {
+	.novavault-icon-picker__grid {
+		grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+	}
+}
